@@ -13,6 +13,14 @@
             -main
               -main.controller.ts
               -main.controller.spec.ts
+          -features
+            -feature-name
+              -models
+                -feature-name-models.ts (will contain enums, interfaces and types for the same feature)
+              -services
+                -feature-name.service.ts
+                -feature-name.service.spec.ts
+              -consts.ts
           -models
             -topic-name.models.ts (will contain enums, interfaces and types for the same topic)
             -general.models.ts (for generic types)
