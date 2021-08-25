@@ -4,10 +4,10 @@
   Ex: 
 
         -src
-             - api
-                  -graph (example)
-                    - graph-api.ts
-                    - graph-api.spec.ts
-                  -api.module.ts
+          - api
+            -graph (example)
+              -graph-api.ts
+              -graph-api.spec.ts
+            -api.module.ts
 
 <br />
