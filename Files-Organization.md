@@ -17,12 +17,16 @@
             -topic-name.models.ts (will contain enums, interfaces and types for the same topic)
             -general.models.ts (for generic types)
           -services
-            -feature-name
-              -feature-name.service.ts
-              -feature-name.service.spec.ts
+            -generic-service-name (a service that is commonly used by others)
+              -generic-service-name.service.ts
+              -generic-service-name.service.spec.ts
             -services.module.ts
-          -utils
-            -some-utils.ts
-            -some-utils.spec.ts
+          -utils (will hold general utils that are commonly used by others)
+            -string
+              -string-utils.ts
+              -string-utils.spec.ts
 
 <br />
+
+
+** Difference between service and util:
