@@ -20,7 +20,7 @@
               -services
                 -feature-name.service.ts
                 -feature-name.service.spec.ts
-              -consts.ts
+              -feature-name-consts.ts
           -models
             -topic-name.models.ts (will contain enums, interfaces and types for the same topic)
             -general.models.ts (for generic types)
