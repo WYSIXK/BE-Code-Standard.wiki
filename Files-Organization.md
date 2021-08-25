@@ -13,5 +13,8 @@
             -main
               -main.controller.ts
               -main.controller.spec.ts
+          -models
+            -topic-name.models.ts (will contain enums, interfaces and types for the same topic)
+            -general.models.ts (for generic types)
 
 <br />
