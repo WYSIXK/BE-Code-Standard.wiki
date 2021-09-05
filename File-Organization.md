@@ -38,4 +38,6 @@
 <br />
 
 
-** Difference between service and util:
+What is the difference between a service and a util?
+A service has external dependencies, often the logic can be more 'complicated'.
+A util has no external dependencies and no state, hence the functions in it are 'pure' and 'simple', they take input and return output without relying on anything external.
