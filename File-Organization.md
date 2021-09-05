@@ -1,4 +1,4 @@
-# 1. New Service folder structure
+# 1. New Micro-Service folder structure
 
  <br />
   Ex: 
